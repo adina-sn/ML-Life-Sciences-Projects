@@ -1,0 +1,9 @@
+{
+    "Breast": 0,
+    "Colorectal": 1,
+    "Glioblastoma": 2,
+    "Healthy": 3,
+    "Hepatobiliary": 4,
+    "Lung": 5,
+    "Pancreatic": 6
+}
