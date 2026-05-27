@@ -127,4 +127,3 @@ Main file:
 - Projects are organized as separate assignments rather than one continuous pipeline.
 - Some notebooks include saved outputs from the original runs.
 - Data files are included where they were part of the project submission.
-- `src/` is used consistently for source notebooks and scripts.
