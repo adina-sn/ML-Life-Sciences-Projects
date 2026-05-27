@@ -17,6 +17,23 @@ The projects cover metabolomics classification, missing/dirty data experiments, 
 | `PROJECT_8` | Hyperbolic graph neural networks | Extends graph learning with hyperbolic embeddings and graph convolution. |
 | `PROJECT_9` | Equivariant graph neural networks | Implements invariant/equivariant graph layers for molecular property prediction. |
 
+## What I Learned
+
+These projects helped me connect machine learning methods with the kinds of data problems that come up in life-science research. Across the assignments, I worked with tabular omics data, gene-expression matrices, missing or corrupted values, 2D/3D geometric data, and molecular graphs.
+
+Some of the main things I practiced were:
+
+- preprocessing biological datasets before modeling
+- handling missing, noisy, or intentionally corrupted data
+- comparing classical ML models across different data-cleaning strategies
+- thinking about class imbalance in biomedical classification tasks
+- using feature importance to interpret model behavior
+- working with 3D reconstruction and geometric constraints
+- building graph neural network layers for molecular data
+- understanding why geometry, invariance, and equivariance matter for molecular ML
+
+The projects also made it clear that model performance depends heavily on data preparation. Small choices in preprocessing, imputation, feature selection, or representation can change the outcome a lot, especially in life-science datasets where sample sizes are often limited and features are high-dimensional.
+
 ## Repository Structure
 
 ```text
